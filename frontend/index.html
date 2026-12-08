@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniOJ · 题目列表</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Mini<span>OJ</span></a>
+      <nav class="nav-links">
+        <a href="#" class="active">题目</a>
+        <a href="#">提交记录</a>
+        <a href="#">排行榜</a>
+        <a href="#">关于</a>
+      </nav>
+      <div class="nav-auth">
+        <button class="btn btn-outline">登录</button>
+        <button class="btn btn-primary">注册</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主内容 -->
+  <main class="container">
+    <section class="page-head">
+      <h1>题目列表</h1>
+      <p class="subtitle">从简单题开始，一道一道做。当前为静态演示页，Phase 3 将接入真实数据。</p>
+    </section>
+
+    <!-- 筛选栏 -->
+    <section class="toolbar">
+      <input id="search-input" type="text" placeholder="搜索题号或标题…" />
+      <div class="difficulty-filter" id="difficulty-filter">
+        <button class="chip active" data-diff="all">全部</button>
+        <button class="chip chip-easy" data-diff="easy">简单</button>
+        <button class="chip chip-medium" data-diff="medium">中等</button>
+        <button class="chip chip-hard" data-diff="hard">困难</button>
+      </div>
+    </section>
+
+    <!-- 题目表格：数据由 js/main.js 动态渲染 -->
+    <section class="problem-table-wrap">
+      <table class="problem-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>题目</th>
+            <th>难度</th>
+            <th id="rate-header" style="cursor: pointer" title="点击按通过率排序">通过率 <span id="sort-arrow">↑</span></th>
+          </tr>
+        </thead>
+        <tbody id="problem-tbody">
+          <!-- 由 JS 填充 -->
+        </tbody>
+      </table>
+      <p id="empty-tip" class="empty-tip" hidden>没有匹配的题目</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MiniOJ · 一个边学边做的全栈项目 ·
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
