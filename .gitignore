@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 环境与密钥
+.env
+*.pem
+*.key
+
+# 数据库文件
+*.db
+*.sqlite3
+
+# 判题临时目录
+judge/run/
+judge/tmp/
