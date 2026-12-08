@@ -8,7 +8,7 @@
 
 ![Vue](https://img.shields.io/badge/Vue-3-green.svg)
 
-![Status](https://img.shields.io/badge/status-in%20progress-orange.svg)
+![Status](https://img.shields.io/badge/status-in_progress-orange.svg)
 
 > 大二学生边学边做的全栈项目：在线提交代码，系统自动编译、沙箱运行并判定结果。用 C++ 写判题机，Python + FastAPI 做后端，Vue 3 做前端——把「写代码」变成「能跑的产品」。
 
@@ -54,13 +54,9 @@ flowchart LR
 
 ## 界面预览
 
-把浏览器截图保存为 `docs/screenshot.png`，即可在此显示：
-
-```html
 <p align="center">
   <img src="docs/screenshot.png" alt="题目列表页预览" width="720">
 </p>
-```
 
 ## 快速开始（Phase 0）
 
